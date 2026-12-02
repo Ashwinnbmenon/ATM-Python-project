@@ -1,154 +1,240 @@
+# 🌈 ATM Banking System
+### ⚡ Next-Generation Console Banking Experience | Python & OOP
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:022C22,45:047857,100:FBBF24&text=ATM%20Banking%20System&fontColor=ECFDF5&fontSize=54&fontAlignY=38&desc=Console%20ATM%20built%20with%20Python%20%26%20OOP&descSize=20&descAlignY=60&descColor=FDE68A" alt="ATM Banking System"/>
-
-<a href="https://github.com/Ashwinnbmenon/ATM-Python-project">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=FBBF24&center=true&vCenter=true&width=640&lines=%3E+Enter+your+PIN...;%3E+Deposit%2C+withdraw+%26+check+balance;%3E+Secure.+Validated.+Object-Oriented." alt="Typing animation"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,25:2563EB,55:7C3AED,80:DB2777,100:F97316&text=ATM%20BANKING%20SYSTEM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SMART%20BANKING%20%7C%20POWERED%20BY%20PYTHON&descSize=17&descColor=E0F2FE&descAlignY=60" width="100%" alt="ATM Banner"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-022C22?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Python"/>
-<img src="https://img.shields.io/badge/OOP-022C22?style=for-the-badge&logoColor=34D399" alt="OOP"/>
-<img src="https://img.shields.io/badge/Jupyter-022C22?style=for-the-badge&logo=jupyter&logoColor=FBBF24" alt="Jupyter"/>
-<img src="https://img.shields.io/badge/Google_Colab-022C22?style=for-the-badge&logo=googlecolab&logoColor=34D399" alt="Google Colab"/>
+[![Python](https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
+[![OOP](https://img.shields.io/badge/OBJECT--ORIENTED-PROGRAMMING-7C3AED?style=for-the-badge)](https://en.wikipedia.org/wiki/Object-oriented_programming)
+[![Jupyter](https://img.shields.io/badge/JUPYTER-NOTEBOOK-F97316?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Colab](https://img.shields.io/badge/GOOGLE-COLAB-FACC15?style=for-the-badge&logo=googlecolab&logoColor=black)](https://colab.research.google.com/)
+
+<br/>
+
+**💳 Banking made simple. Coding made powerful.**
+
+[Explore Project](https://github.com/Ashwinnbmenon/ATM-Python-project) • [Report an Issue](https://github.com/Ashwinnbmenon/ATM-Python-project/issues)
 
 </div>
 
-<br/>
-
-## 🏦 About
-
-A simple **console-based ATM banking system** built with **Python** and **Object-Oriented Programming**. It works like a real ATM: verify your PIN, check your balance, deposit and withdraw money, with validation that blocks bad input and overdrafts.
-
-```text
-╔══════════════════════════════════╗
-║          ATM  MAIN MENU          ║
-╠══════════════════════════════════╣
-║   1.  Check Balance              ║
-║   2.  Deposit Money              ║
-║   3.  Withdraw Money             ║
-║   4.  Exit                       ║
-╚══════════════════════════════════╝
-```
-
-<sub>Illustrative menu to show the idea. See the notebook for the exact output.</sub>
-
 ---
 
-## 💳 Features
+## 💎 01 | Project Overview
+
+Welcome to the **ATM Banking System**, a Python-powered console application that simulates essential ATM banking operations using Object-Oriented Programming.
+
+Experience a simple banking environment with PIN authentication, balance inquiry, deposits, and withdrawals.
+
+Designed to demonstrate how Python fundamentals can be transformed into a practical application.
+
+## 🚀 02 | Features
 
 <table>
-  <tr>
-    <td align="center" width="25%">🔐<br/><b>PIN authentication</b><br/><sub>Verifies the PIN before access</sub></td>
-    <td align="center" width="25%">💰<br/><b>Check balance</b><br/><sub>Shows current account balance</sub></td>
-    <td align="center" width="25%">💵<br/><b>Deposit</b><br/><sub>Add money to the account</sub></td>
-    <td align="center" width="25%">💸<br/><b>Withdraw</b><br/><sub>Only if funds are sufficient</sub></td>
-  </tr>
-  <tr>
-    <td align="center">⚠️<br/><b>Balance validation</b><br/><sub>Blocks overdrafts</sub></td>
-    <td align="center">❌<br/><b>Input validation</b><br/><sub>Handles invalid amounts and choices</sub></td>
-    <td align="center">🚪<br/><b>Safe exit</b><br/><sub>Leave the ATM cleanly</sub></td>
-    <td align="center">🧱<br/><b>OOP design</b><br/><sub>Classes, methods, encapsulation</sub></td>
-  </tr>
+<tr>
+<td align="center" width="50%">
+
+### 🔐 Authentication
+
+Secure PIN verification before accessing ATM operations.
+
+</td>
+<td align="center" width="50%">
+
+### 💰 Balance Inquiry
+
+View the current available account balance.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 💸 Cash Withdrawal
+
+Withdraw money with balance validation.
+
+</td>
+<td align="center" width="50%">
+
+### 💵 Cash Deposit
+
+Add money to the account with amount validation.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 🛡️ Error Handling
+
+Handle invalid inputs and prevent overdrafts.
+
+</td>
+<td align="center" width="50%">
+
+### 🚪 Safe Exit
+
+End the ATM session through the exit option.
+
+</td>
+</tr>
 </table>
 
----
+## 🖥️ 03 | ATM Dashboard
 
-## 🧠 How It Works
+```text
+╭──────────────────────────────────────╮
+│                                      │
+│          ✨ DIGITAL BANKING          │
+│             ATM TERMINAL             │
+│                                      │
+├──────────────────────────────────────┤
+│                                      │
+│       🔹 1. CHECK BALANCE             │
+│       🔹 2. DEPOSIT MONEY             │
+│       🔹 3. WITHDRAW MONEY            │
+│       🔹 4. EXIT                      │
+│                                      │
+├──────────────────────────────────────┤
+│                                      │
+│        SELECT YOUR OPERATION         │
+│                                      │
+╰──────────────────────────────────────╯
+```
+
+## 🔄 04 | System Workflow
 
 ```mermaid
 flowchart TD
-    A([Insert card]) --> B{Enter PIN}
-    B -- Wrong --> X[Access denied]
-    B -- Correct --> C[Main menu]
-    C --> D[Check balance]
-    C --> E[Deposit]
-    C --> F[Withdraw]
-    C --> G[Exit]
-    F --> H{Enough balance?}
-    H -- Yes --> I[Cash dispensed]
-    H -- No --> J[Insufficient funds]
-    style A fill:#022C22,stroke:#FBBF24,color:#fff
-    style B fill:#022C22,stroke:#FBBF24,color:#fff
-    style I fill:#022C22,stroke:#34D399,color:#fff
-    style X fill:#022C22,stroke:#F87171,color:#fff
-    style J fill:#022C22,stroke:#F87171,color:#fff
+    A([🚀 START]) --> B[🔐 Enter PIN]
+    B --> C{PIN Correct?}
+    C -->|No| D[❌ Access Denied]
+    D --> B
+    C -->|Yes| E[💎 ATM Dashboard]
+    E --> F{Choose Operation}
+    F -->|Balance| G[💰 Display Balance]
+    F -->|Deposit| H[💵 Enter Amount]
+    F -->|Withdraw| I[💸 Enter Amount]
+    F -->|Exit| J([🚪 END])
+    G --> E
+    H --> K{Valid Amount?}
+    K -->|Yes| L[Update Balance]
+    K -->|No| M[⚠️ Error Message]
+    L --> E
+    M --> E
+    I --> N{Sufficient Funds?}
+    N -->|Yes| O[Deduct Balance]
+    N -->|No| P[⚠️ Insufficient Funds]
+    O --> E
+    P --> E
+
+    style A fill:#2563EB,color:#fff,stroke:#60A5FA
+    style E fill:#7C3AED,color:#fff,stroke:#C4B5FD
+    style J fill:#059669,color:#fff,stroke:#6EE7B7
+    style D fill:#DC2626,color:#fff,stroke:#FCA5A5
+    style P fill:#DB2777,color:#fff,stroke:#F9A8D4
 ```
 
----
+## 🧰 05 | Tech Stack
 
-## 🚀 How to Run
+| Technology | Application |
+|---|---|
+| 🐍 Python 3 | Core development |
+| 🧱 OOP | Classes and objects |
+| 📓 Jupyter | Notebook environment |
+| ☁️ Google Colab | Cloud execution |
+| 🐙 GitHub | Source code management |
 
-<details open>
-<summary><b>☁️ Google Colab (easiest)</b></summary>
+## 🧠 06 | Concepts Applied
 
-1. Download or clone this repository.
-2. Open `atm-banking-system.ipynb` in **Google Colab**.
-3. Run the notebook cells in order.
-4. Enter the PIN and follow the ATM menu.
+- Classes and Objects
+- Constructors and Instance Variables
+- Methods and Encapsulation
+- Conditional Statements
+- Loops and Iterations
+- User Input and Output
+- Input Validation
+- Banking Transaction Logic
 
-</details>
+## ⚡ 07 | Installation & Execution
 
-<details>
-<summary><b>📓 Jupyter Notebook / JupyterLab</b></summary>
+**Step 1 — Clone the repository**
 
 ```bash
 git clone https://github.com/Ashwinnbmenon/ATM-Python-project.git
+```
+
+**Step 2 — Open project directory**
+
+```bash
 cd ATM-Python-project
+```
+
+**Step 3 — Install Jupyter**
+
+```bash
+pip install notebook
+```
+
+**Step 4 — Launch notebook**
+
+```bash
 jupyter notebook atm-banking-system.ipynb
 ```
 
-Run the cells in order.
+Alternatively, upload the notebook to [Google Colab](https://colab.research.google.com/) and execute its cells.
 
-</details>
+## 🔑 08 | Demo Access
 
-### 🔑 Demo PIN
+<div align="center">
 
-```text
-PIN: 2005
-```
+| Credential | Demo Value |
+|:---:|:---:|
+| 🔐 ATM PIN | `2005` |
 
-> ⚠️ This PIN is for the demo only. Never use real banking credentials.
+</div>
 
----
+> ⚠️ This is a demonstration credential only. Do not use real banking credentials.
 
-## 🧰 Concepts Demonstrated
-
-| 🧱 OOP | 🧮 Logic | 🛡️ Safety |
-|:-------|:---------|:----------|
-| Classes and objects | Conditional statements | PIN authentication |
-| Constructors | Loops | Input validation |
-| Methods | User input | Balance checks |
-| Encapsulation | Transaction handling | |
-
----
-
-## 📂 Project Structure
+## 📁 09 | Project Structure
 
 ```text
 ATM-Python-project/
 │
-├── README.md
-└── atm-banking-system.ipynb
+├── 📄 README.md
+│
+└── 📓 atm-banking-system.ipynb
 ```
 
-## 🎯 Objective
+## 🌟 10 | Future Enhancements
 
-To demonstrate Python fundamentals, Object-Oriented Programming, user authentication, input validation and basic banking transaction handling through a simple ATM simulation.
+- [ ] 👥 Multiple customer accounts
+- [ ] 📜 Transaction history
+- [ ] 🔑 Change PIN functionality
+- [ ] 🗄️ Database integration
+- [ ] 🖥️ Graphical user interface
+- [ ] 🛡️ Improved authentication and security
+- [ ] 🧪 Automated unit testing
+
+## 🎯 11 | Project Goal
+
+To develop practical Python programming skills by creating a simple ATM simulation that demonstrates Object-Oriented Programming, authentication, transaction processing, and validation.
 
 ---
 
 <div align="center">
 
-### 👨‍💻 Built by **Ashwinn B Menon**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:2563EB,50:7C3AED,100:DB2777&text=BUILT%20WITH%20%F0%9F%92%9C%20AND%20PYTHON&fontColor=FFFFFF&fontSize=24" width="100%" alt="Built with Python"/>
 
-<a href="https://ashwinnbmenonportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-022C22?style=for-the-badge&logo=vercel&logoColor=34D399" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/ashwinn-b-menon"><img src="https://img.shields.io/badge/LinkedIn-022C22?style=for-the-badge&logo=linkedin&logoColor=FBBF24" alt="LinkedIn"/></a>
-<a href="https://github.com/Ashwinnbmenon"><img src="https://img.shields.io/badge/GitHub-022C22?style=for-the-badge&logo=github&logoColor=34D399" alt="GitHub"/></a>
+### 👨‍💻 Created by Ashwinn B Menon
 
-<sub>⭐ Star the repo if it helped!</sub>
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-2563EB?style=for-the-badge)](https://ashwinnbmenonportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ashwinn-b-menon)
+[![GitHub](https://img.shields.io/badge/GITHUB-DB2777?style=for-the-badge&logo=github)](https://github.com/Ashwinnbmenon)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FBBF24,50:047857,100:022C22&section=footer" alt="Footer"/>
+**⭐ If you like this project, give it a star!**
 
 </div>
