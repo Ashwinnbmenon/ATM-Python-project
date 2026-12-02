@@ -1,4 +1,4 @@
-# 🌈 ATM Banking System
+#  ATM Banking System
 ### ⚡ Next-Generation Console Banking Experience | Python & OOP
 
 <div align="center">
@@ -219,16 +219,7 @@ ATM-Python-project/
 - [ ] 🛡️ Improved authentication and security
 - [ ] 🧪 Automated unit testing
 
-## 🎯 11 | Project Goal
-
-To develop practical Python programming skills by creating a simple ATM simulation that demonstrates Object-Oriented Programming, authentication, transaction processing, and validation.
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:2563EB,50:7C3AED,100:DB2777&text=BUILT%20WITH%20%F0%9F%92%9C%20AND%20PYTHON&fontColor=FFFFFF&fontSize=24" width="100%" alt="Built with Python"/>
-
+#
 ### 👨‍💻 Created by Ashwinn B Menon
 
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-2563EB?style=for-the-badge)](https://ashwinnbmenonportfolio.vercel.app/)
